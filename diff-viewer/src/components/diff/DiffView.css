@@ -1,0 +1,89 @@
+.diff-view {
+    height: 100%;
+    overflow: auto;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 1.5;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+}
+
+.diff-empty {
+    padding: 32px;
+    text-align: center;
+    color: var(--text-dim);
+}
+
+.diff-split {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr) 48px minmax(0, 1fr);
+    align-content: start;
+}
+
+.diff-unified {
+    display: grid;
+    grid-template-columns: 20px 48px 48px minmax(0, 1fr);
+    align-content: start;
+}
+
+.diff-row {
+    display: contents;
+}
+
+.line-no {
+    padding: 1px 8px;
+    text-align: right;
+    color: var(--text-dim);
+    user-select: none;
+    border-right: 1px solid var(--border);
+}
+
+.gutter-marker {
+    padding: 1px 4px;
+    text-align: center;
+    user-select: none;
+}
+
+.code {
+    padding: 1px 10px;
+    white-space: pre;
+    overflow-x: auto;
+}
+
+.diff-row--delete .line-no,
+.diff-row--delete .code,
+.diff-row--delete .gutter-marker,
+.diff-cell--delete {
+    background: var(--del-bg);
+}
+
+.diff-row--insert .line-no,
+.diff-row--insert .code,
+.diff-row--insert .gutter-marker,
+.diff-cell--insert {
+    background: var(--add-bg);
+}
+
+.diff-row--delete .gutter-marker { color: var(--del-text); }
+.diff-row--insert .gutter-marker { color: var(--add-text); }
+
+.diff-cell--empty {
+    background: repeating-linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.02),
+        rgba(255, 255, 255, 0.02) 6px,
+        rgba(255, 255, 255, 0.04) 6px,
+        rgba(255, 255, 255, 0.04) 12px
+    );
+}
+
+.word-delete {
+    background: var(--del-bg-strong);
+    border-radius: 2px;
+}
+
+.word-insert {
+    background: var(--add-bg-strong);
+    border-radius: 2px;
+}

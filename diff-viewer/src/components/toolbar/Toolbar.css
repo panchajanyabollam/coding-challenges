@@ -1,0 +1,100 @@
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 8px 16px;
+    background: var(--bg-elevated);
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+}
+
+.toolbar__title {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.toolbar__controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.toolbar__select {
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 5px 8px;
+    font-size: 13px;
+}
+
+.toolbar__checkbox {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--text-dim);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.toolbar__stats {
+    display: flex;
+    gap: 10px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    padding: 0 4px;
+}
+
+.stat--add { color: var(--add-text); }
+.stat--del { color: var(--del-text); }
+.stat--mod { color: var(--mod-text); }
+
+.toolbar__view-toggle {
+    display: flex;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.btn {
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--text);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    white-space: nowrap;
+}
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.btn--primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+.btn--primary:hover {
+    background: var(--accent-hover);
+}
+
+.btn--ghost {
+    background: transparent;
+}
+
+.btn--toggle {
+    border: none;
+    border-radius: 0;
+}
+
+.btn--toggle.is-active {
+    background: var(--accent);
+    color: #fff;
+}
